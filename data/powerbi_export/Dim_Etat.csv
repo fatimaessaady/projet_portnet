@@ -1,0 +1,5 @@
+id_etat,libelle_etat,ordre_etat
+1,Validé,1
+2,Rejeté,2
+3,Annulé,3
+4,En cours de traitement,4

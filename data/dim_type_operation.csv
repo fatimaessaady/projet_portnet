@@ -1,0 +1,10 @@
+id_type_operation,libelle_type_operation,portail,sla_cible_jours
+1,Bon à Délivrer,Commerce Extérieur,3
+2,Bon à Délivrer MEAD Aérien,CARGO,3
+3,Connaissement Import/Export,PORTS,3
+4,Contrôle Physique,Commerce Extérieur,6
+5,Déclaration Douanière (DUM),Commerce Extérieur,5
+6,Escale,PORTS,2
+7,Manifeste MEAD Aérien,CARGO,3
+8,Titre Domicilié,Commerce Extérieur,4
+9,Titre Imputé,Commerce Extérieur,4

@@ -1,0 +1,14 @@
+variable,baisse_AUC_moyenne,ecart_type
+nb_pieces_jointes,0.1273,0.0158
+type_operation,0.0485,0.0105
+montant_log,0.043,0.0151
+portail,0.0161,0.0035
+canal_depot,0.0157,0.0054
+operateur_nouveau,0.013,0.0056
+bureau,0.0067,0.0038
+type_operateur,0.0021,0.0025
+poids_log,0.0002,0.0002
+mois,-0.0001,0.0002
+jour_semaine,-0.0003,0.0006
+charge_par_agent,-0.0011,0.0015
+type_entite,-0.0026,0.0013

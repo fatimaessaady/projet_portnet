@@ -1,0 +1,264 @@
+id_operation,proba_rejet,niveau_risque,ordre_niveau,facteur_principal,date_scoring
+9929,0.4252,Élevé,1,Nb de pièces jointes : faible,2026-12-17
+2178,0.3938,Élevé,1,Nb de pièces jointes : faible,2026-12-17
+7041,0.3934,Élevé,1,Nb de pièces jointes : faible,2026-12-17
+9947,0.3916,Élevé,1,Nb de pièces jointes : faible,2026-12-17
+9975,0.3872,Élevé,1,Nb de pièces jointes : faible,2026-12-17
+7324,0.3668,Élevé,1,Nb de pièces jointes : faible,2026-12-17
+4992,0.3657,Élevé,1,Type : Contrôle Physique,2026-12-17
+9965,0.3515,Élevé,1,Nb de pièces jointes : faible,2026-12-17
+9985,0.3339,Élevé,1,Type : Contrôle Physique,2026-12-17
+3945,0.329,Élevé,1,Type : Contrôle Physique,2026-12-17
+7607,0.3283,Élevé,1,Type : Contrôle Physique,2026-12-17
+6281,0.3057,Élevé,1,Nb de pièces jointes : faible,2026-12-17
+4844,0.2965,Élevé,1,Nb de pièces jointes : faible,2026-12-17
+9986,0.2905,Élevé,1,Nb de pièces jointes : faible,2026-12-17
+4261,0.286,Élevé,1,Nb de pièces jointes : faible,2026-12-17
+3174,0.2652,Élevé,1,Type : Contrôle Physique,2026-12-17
+7362,0.2642,Élevé,1,Type : Contrôle Physique,2026-12-17
+7648,0.2619,Élevé,1,Type : Contrôle Physique,2026-12-17
+9944,0.2616,Élevé,1,Nb de pièces jointes : faible,2026-12-17
+8631,0.2588,Élevé,1,Type : Contrôle Physique,2026-12-17
+958,0.2571,Élevé,1,Nb de pièces jointes : faible,2026-12-17
+9946,0.2528,Élevé,1,Nb de pièces jointes : faible,2026-12-17
+1729,0.2517,Élevé,1,Nb de pièces jointes : faible,2026-12-17
+7783,0.2505,Élevé,1,Nb de pièces jointes : faible,2026-12-17
+9906,0.2437,Élevé,1,Opérateur nouveau,2026-12-17
+1109,0.2401,Élevé,1,Opérateur nouveau,2026-12-17
+9966,0.2397,Élevé,1,Nb de pièces jointes : faible,2026-12-17
+9983,0.2358,Élevé,1,Charge du bureau : élevé,2026-12-17
+9923,0.2354,Élevé,1,Opérateur nouveau,2026-12-17
+9835,0.2327,Élevé,1,Nb de pièces jointes : faible,2026-12-17
+9911,0.2231,Élevé,1,Type : Contrôle Physique,2026-12-17
+2049,0.2199,Élevé,1,Opérateur nouveau,2026-12-17
+1919,0.2177,Élevé,1,Nb de pièces jointes : faible,2026-12-17
+1761,0.2167,Élevé,1,Nb de pièces jointes : faible,2026-12-17
+7168,0.2157,Élevé,1,Nb de pièces jointes : faible,2026-12-17
+6488,0.2151,Élevé,1,Montant : élevé,2026-12-17
+9747,0.2133,Élevé,1,Nb de pièces jointes : faible,2026-12-17
+95,0.2074,Élevé,1,Montant : élevé,2026-12-17
+9963,0.2053,Élevé,1,Nb de pièces jointes : faible,2026-12-17
+9182,0.2,Moyen,2,Type : Contrôle Physique,2026-12-17
+4318,0.1985,Moyen,2,Montant : élevé,2026-12-17
+9450,0.1946,Moyen,2,Type : Contrôle Physique,2026-12-17
+9973,0.1945,Moyen,2,Charge du bureau : élevé,2026-12-17
+7253,0.1922,Moyen,2,Opérateur nouveau,2026-12-17
+4386,0.1912,Moyen,2,Type : Contrôle Physique,2026-12-17
+8960,0.1873,Moyen,2,Montant : élevé,2026-12-17
+6444,0.1831,Moyen,2,Nb de pièces jointes : faible,2026-12-17
+5964,0.181,Moyen,2,Nb de pièces jointes : faible,2026-12-17
+6002,0.1799,Moyen,2,Type : Contrôle Physique,2026-12-17
+4177,0.1779,Moyen,2,Nb de pièces jointes : faible,2026-12-17
+9979,0.1743,Moyen,2,Nb de pièces jointes : faible,2026-12-17
+9984,0.1739,Moyen,2,Type : Contrôle Physique,2026-12-17
+4328,0.1715,Moyen,2,Opérateur nouveau,2026-12-17
+9967,0.1714,Moyen,2,Nb de pièces jointes : faible,2026-12-17
+3228,0.1702,Moyen,2,Entité : Personne Morale,2026-12-17
+9992,0.1684,Moyen,2,Nb de pièces jointes : faible,2026-12-17
+7360,0.1671,Moyen,2,Nb de pièces jointes : faible,2026-12-17
+2015,0.1661,Moyen,2,Nb de pièces jointes : faible,2026-12-17
+6712,0.1627,Moyen,2,Nb de pièces jointes : faible,2026-12-17
+9950,0.1568,Moyen,2,Nb de pièces jointes : faible,2026-12-17
+9982,0.1566,Moyen,2,Nb de pièces jointes : faible,2026-12-17
+6581,0.1549,Moyen,2,Nb de pièces jointes : faible,2026-12-17
+9972,0.1517,Moyen,2,Type : Contrôle Physique,2026-12-17
+3756,0.15,Moyen,2,Montant : élevé,2026-12-17
+8178,0.1495,Moyen,2,Montant : élevé,2026-12-17
+9978,0.148,Moyen,2,Bureau : Oujda,2026-12-17
+9845,0.1468,Moyen,2,Montant : élevé,2026-12-17
+6297,0.1466,Moyen,2,Nb de pièces jointes : faible,2026-12-17
+7349,0.1457,Moyen,2,Entité : Personne Morale,2026-12-17
+6325,0.144,Moyen,2,Type : Contrôle Physique,2026-12-17
+2810,0.1428,Moyen,2,Nb de pièces jointes : faible,2026-12-17
+2814,0.1417,Moyen,2,Montant : élevé,2026-12-17
+1873,0.141,Moyen,2,Opérateur nouveau,2026-12-17
+5794,0.139,Moyen,2,Montant : élevé,2026-12-17
+3204,0.1359,Moyen,2,Nb de pièces jointes : faible,2026-12-17
+8142,0.1354,Moyen,2,Nb de pièces jointes : faible,2026-12-17
+9981,0.1349,Moyen,2,Nb de pièces jointes : faible,2026-12-17
+3217,0.1342,Moyen,2,Nb de pièces jointes : faible,2026-12-17
+2763,0.1338,Moyen,2,Opérateur nouveau,2026-12-17
+351,0.1318,Moyen,2,Canal : EDI,2026-12-17
+9957,0.1316,Moyen,2,Nb de pièces jointes : faible,2026-12-17
+6743,0.1305,Moyen,2,Nb de pièces jointes : faible,2026-12-17
+8015,0.1294,Moyen,2,Nb de pièces jointes : faible,2026-12-17
+1370,0.1294,Moyen,2,Montant : élevé,2026-12-17
+9970,0.1292,Moyen,2,Opérateur nouveau,2026-12-17
+4577,0.1286,Moyen,2,Bureau : Oujda,2026-12-17
+2154,0.125,Moyen,2,Nb de pièces jointes : faible,2026-12-17
+9969,0.1247,Moyen,2,Charge du bureau : élevé,2026-12-17
+773,0.1246,Moyen,2,Entité : Personne Morale,2026-12-17
+3466,0.1243,Moyen,2,Montant : élevé,2026-12-17
+8980,0.1239,Moyen,2,Nb de pièces jointes : faible,2026-12-17
+8154,0.1226,Moyen,2,Montant : élevé,2026-12-17
+9057,0.1196,Moyen,2,Canal : EDI,2026-12-17
+9551,0.1187,Moyen,2,Opérateur nouveau,2026-12-17
+9951,0.1155,Moyen,2,Montant : élevé,2026-12-17
+7770,0.1146,Moyen,2,Montant : élevé,2026-12-17
+9919,0.1137,Moyen,2,Bureau : Oujda,2026-12-17
+9240,0.113,Moyen,2,Montant : élevé,2026-12-17
+9968,0.1108,Moyen,2,Montant : élevé,2026-12-17
+6469,0.1107,Moyen,2,Nb de pièces jointes : faible,2026-12-17
+9941,0.1107,Moyen,2,Opérateur nouveau,2026-12-17
+5881,0.1096,Moyen,2,Nb de pièces jointes : faible,2026-12-17
+892,0.1086,Faible,3,Nb de pièces jointes : faible,2026-12-17
+4150,0.1086,Faible,3,Nb de pièces jointes : faible,2026-12-17
+971,0.1078,Faible,3,Montant : élevé,2026-12-17
+9964,0.1077,Faible,3,Nb de pièces jointes : faible,2026-12-17
+5807,0.1073,Faible,3,Type : Contrôle Physique,2026-12-17
+9865,0.1073,Faible,3,Montant : élevé,2026-12-17
+9999,0.1067,Faible,3,Nb de pièces jointes : faible,2026-12-17
+9956,0.1052,Faible,3,Canal : EDI,2026-12-17
+3757,0.1046,Faible,3,Opérateur nouveau,2026-12-17
+4785,0.1033,Faible,3,Montant : élevé,2026-12-17
+5954,0.1018,Faible,3,Nb de pièces jointes : faible,2026-12-17
+8627,0.1014,Faible,3,Bureau : Oujda,2026-12-17
+8805,0.1012,Faible,3,Montant : élevé,2026-12-17
+2819,0.1008,Faible,3,Nb de pièces jointes : faible,2026-12-17
+9995,0.1001,Faible,3,Nb de pièces jointes : faible,2026-12-17
+259,0.0991,Faible,3,Nb de pièces jointes : faible,2026-12-17
+449,0.0983,Faible,3,Montant : élevé,2026-12-17
+5813,0.0952,Faible,3,Nb de pièces jointes : faible,2026-12-17
+2671,0.0929,Faible,3,Entité : Personne Morale,2026-12-17
+3212,0.0924,Faible,3,Canal : EDI,2026-12-17
+6785,0.0923,Faible,3,Type : Contrôle Physique,2026-12-17
+9977,0.0889,Faible,3,Nb de pièces jointes : faible,2026-12-17
+7954,0.0887,Faible,3,Montant : élevé,2026-12-17
+6322,0.0879,Faible,3,Canal : EDI,2026-12-17
+8913,0.0865,Faible,3,Nb de pièces jointes : faible,2026-12-17
+9989,0.0864,Faible,3,Opérateur nouveau,2026-12-17
+5982,0.0863,Faible,3,Type : Contrôle Physique,2026-12-17
+9437,0.0848,Faible,3,Montant : élevé,2026-12-17
+9913,0.0836,Faible,3,Nb de pièces jointes : faible,2026-12-17
+4485,0.0828,Faible,3,Nb de pièces jointes : faible,2026-12-17
+2242,0.0826,Faible,3,Canal : EDI,2026-12-17
+986,0.0825,Faible,3,Montant : élevé,2026-12-17
+373,0.0822,Faible,3,Type : Contrôle Physique,2026-12-17
+1772,0.0818,Faible,3,Type : Contrôle Physique,2026-12-17
+3151,0.0818,Faible,3,Opérateur nouveau,2026-12-17
+9533,0.0816,Faible,3,Canal : EDI,2026-12-17
+9869,0.0797,Faible,3,Montant : élevé,2026-12-17
+1360,0.0794,Faible,3,Nb de pièces jointes : faible,2026-12-17
+8321,0.0793,Faible,3,Nb de pièces jointes : faible,2026-12-17
+6772,0.0786,Faible,3,Type : Contrôle Physique,2026-12-17
+6578,0.0785,Faible,3,Nb de pièces jointes : faible,2026-12-17
+8558,0.0777,Faible,3,Opérateur nouveau,2026-12-17
+1658,0.0767,Faible,3,Entité : Personne Morale,2026-12-17
+4093,0.076,Faible,3,Charge du bureau : élevé,2026-12-17
+1141,0.075,Faible,3,Canal : EDI,2026-12-17
+6427,0.0742,Faible,3,Nb de pièces jointes : faible,2026-12-17
+7870,0.0737,Faible,3,Nb de pièces jointes : faible,2026-12-17
+9994,0.0732,Faible,3,Nb de pièces jointes : faible,2026-12-17
+1671,0.0722,Faible,3,Nb de pièces jointes : faible,2026-12-17
+9997,0.0717,Faible,3,Montant : élevé,2026-12-17
+9349,0.0713,Faible,3,Canal : EDI,2026-12-17
+462,0.0702,Faible,3,Nb de pièces jointes : faible,2026-12-17
+3014,0.0698,Faible,3,Nb de pièces jointes : faible,2026-12-17
+8353,0.0679,Faible,3,Canal : EDI,2026-12-17
+4030,0.0676,Faible,3,Opérateur nouveau,2026-12-17
+8308,0.0674,Faible,3,Canal : EDI,2026-12-17
+10000,0.067,Faible,3,Montant : élevé,2026-12-17
+4891,0.0664,Faible,3,Montant : élevé,2026-12-17
+8707,0.0663,Faible,3,Nb de pièces jointes : faible,2026-12-17
+9623,0.0662,Faible,3,Montant : élevé,2026-12-17
+7679,0.0657,Faible,3,Nb de pièces jointes : faible,2026-12-17
+7283,0.0641,Faible,3,Nb de pièces jointes : faible,2026-12-17
+5847,0.0634,Faible,3,Montant : élevé,2026-12-17
+9495,0.0633,Faible,3,Montant : élevé,2026-12-17
+872,0.0632,Faible,3,Nb de pièces jointes : faible,2026-12-17
+2093,0.0631,Faible,3,Canal : EDI,2026-12-17
+5991,0.0628,Faible,3,Entité : Personne Morale,2026-12-17
+9538,0.0624,Faible,3,Canal : EDI,2026-12-17
+9651,0.062,Faible,3,Entité : Personne Morale,2026-12-17
+7428,0.0614,Faible,3,Opérateur nouveau,2026-12-17
+4338,0.0613,Faible,3,Montant : élevé,2026-12-17
+7644,0.0604,Faible,3,Nb de pièces jointes : faible,2026-12-17
+9976,0.0596,Faible,3,Charge du bureau : élevé,2026-12-17
+9998,0.0594,Faible,3,Charge du bureau : élevé,2026-12-17
+1840,0.0585,Faible,3,Canal : EDI,2026-12-17
+9940,0.0578,Faible,3,Canal : EDI,2026-12-17
+4418,0.0575,Faible,3,Canal : EDI,2026-12-17
+3319,0.0563,Faible,3,Portail : CARGO,2026-12-17
+3239,0.0563,Faible,3,Type : Escale,2026-12-17
+4373,0.0558,Faible,3,Entité : Personne Morale,2026-12-17
+9958,0.0554,Faible,3,Bureau : Oujda,2026-12-17
+9954,0.0547,Faible,3,Entité : Personne Morale,2026-12-17
+9971,0.0539,Faible,3,Opérateur nouveau,2026-12-17
+5244,0.0532,Faible,3,Montant : élevé,2026-12-17
+9953,0.053,Faible,3,Montant : élevé,2026-12-17
+9936,0.0528,Faible,3,Canal : EDI,2026-12-17
+1167,0.0521,Faible,3,Canal : EDI,2026-12-17
+9915,0.0515,Faible,3,Portail : CARGO,2026-12-17
+6641,0.0513,Faible,3,Bureau : Oujda,2026-12-17
+7081,0.05,Faible,3,Entité : Personne Morale,2026-12-17
+4691,0.0497,Faible,3,Montant : élevé,2026-12-17
+6430,0.0494,Faible,3,Portail : CARGO,2026-12-17
+758,0.0493,Faible,3,Canal : EDI,2026-12-17
+8418,0.0487,Faible,3,Montant : élevé,2026-12-17
+570,0.0478,Faible,3,Nb de pièces jointes : faible,2026-12-17
+7801,0.047,Faible,3,Portail : CARGO,2026-12-17
+1861,0.0463,Faible,3,Opérateur nouveau,2026-12-17
+6000,0.0462,Faible,3,Entité : Personne Morale,2026-12-17
+6733,0.0459,Faible,3,Nb de pièces jointes : faible,2026-12-17
+9974,0.045,Faible,3,Canal : EDI,2026-12-17
+9962,0.045,Faible,3,Montant : élevé,2026-12-17
+3163,0.0438,Faible,3,Canal : EDI,2026-12-17
+76,0.0437,Faible,3,Montant : élevé,2026-12-17
+1595,0.0433,Faible,3,Canal : EDI,2026-12-17
+3363,0.042,Faible,3,Montant : élevé,2026-12-17
+9902,0.0411,Faible,3,Montant : élevé,2026-12-17
+8642,0.041,Faible,3,Portail : CARGO,2026-12-17
+571,0.0409,Faible,3,Nb de pièces jointes : faible,2026-12-17
+9980,0.0406,Faible,3,Portail : CARGO,2026-12-17
+5516,0.0387,Faible,3,Canal : EDI,2026-12-17
+6375,0.0368,Faible,3,Montant : élevé,2026-12-17
+6965,0.0345,Faible,3,Entité : Personne Morale,2026-12-17
+6163,0.0339,Faible,3,Type : Escale,2026-12-17
+2521,0.0335,Faible,3,Bureau : Oujda,2026-12-17
+3569,0.0332,Faible,3,Charge du bureau : élevé,2026-12-17
+6908,0.0328,Faible,3,Nb de pièces jointes : faible,2026-12-17
+8990,0.0312,Faible,3,Canal : EDI,2026-12-17
+1762,0.0309,Faible,3,Montant : élevé,2026-12-17
+9122,0.0305,Faible,3,Canal : EDI,2026-12-17
+1832,0.0304,Faible,3,Bureau : Oujda,2026-12-17
+9955,0.0301,Faible,3,Portail : CARGO,2026-12-17
+565,0.029,Faible,3,Type : Déclaration Douanière (DUM),2026-12-17
+4595,0.029,Faible,3,Entité : Personne Morale,2026-12-17
+5030,0.0284,Faible,3,Canal : EDI,2026-12-17
+9993,0.0272,Faible,3,Charge du bureau : élevé,2026-12-17
+4277,0.0265,Faible,3,Canal : EDI,2026-12-17
+3073,0.0264,Faible,3,Entité : Personne Morale,2026-12-17
+1237,0.0259,Faible,3,Canal : EDI,2026-12-17
+3114,0.0258,Faible,3,Type : Déclaration Douanière (DUM),2026-12-17
+9996,0.0257,Faible,3,Canal : EDI,2026-12-17
+9925,0.0255,Faible,3,Montant : élevé,2026-12-17
+9926,0.0254,Faible,3,Portail : CARGO,2026-12-17
+5218,0.0253,Faible,3,Montant : élevé,2026-12-17
+5499,0.0247,Faible,3,Type : Déclaration Douanière (DUM),2026-12-17
+1479,0.0239,Faible,3,Montant : élevé,2026-12-17
+1536,0.0235,Faible,3,Canal : EDI,2026-12-17
+9991,0.0234,Faible,3,Montant : élevé,2026-12-17
+7352,0.023,Faible,3,Canal : EDI,2026-12-17
+3566,0.0224,Faible,3,Charge du bureau : élevé,2026-12-17
+7091,0.0224,Faible,3,Portail : CARGO,2026-12-17
+1828,0.0224,Faible,3,Entité : Personne Morale,2026-12-17
+9938,0.0224,Faible,3,Montant : élevé,2026-12-17
+8919,0.0215,Faible,3,Type : Déclaration Douanière (DUM),2026-12-17
+2043,0.0209,Faible,3,Canal : EDI,2026-12-17
+8343,0.0208,Faible,3,Type : Contrôle Physique,2026-12-17
+1169,0.0181,Faible,3,Opérateur nouveau,2026-12-17
+1813,0.0174,Faible,3,Montant : élevé,2026-12-17
+6658,0.017,Faible,3,Type : Déclaration Douanière (DUM),2026-12-17
+5653,0.0168,Faible,3,Montant : élevé,2026-12-17
+6070,0.0158,Faible,3,Canal : EDI,2026-12-17
+24,0.0146,Faible,3,Montant : élevé,2026-12-17
+7416,0.0138,Faible,3,Entité : Personne Morale,2026-12-17
+2285,0.0135,Faible,3,Type : Déclaration Douanière (DUM),2026-12-17
+3497,0.012,Faible,3,Type : Déclaration Douanière (DUM),2026-12-17
+5487,0.0118,Faible,3,Canal : EDI,2026-12-17
+9987,0.0111,Faible,3,Type : Déclaration Douanière (DUM),2026-12-17
+9988,0.0098,Faible,3,Type : Déclaration Douanière (DUM),2026-12-17
+156,0.0093,Faible,3,Canal : EDI,2026-12-17
+699,0.0067,Faible,3,Canal : EDI,2026-12-17
+7929,0.0051,Faible,3,Montant : élevé,2026-12-17
+9990,0.0051,Faible,3,Portail : CARGO,2026-12-17

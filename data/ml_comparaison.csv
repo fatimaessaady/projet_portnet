@@ -1,0 +1,5 @@
+modèle,AUC,PR-AUC,précision top 15 %,rappel top 15 %,lift
+Référence (taux moyen),0.4959,0.1104,0.11,0.1456,0.9688
+Régression logistique,0.7256,0.265,0.2823,0.3734,2.4853
+Forêt aléatoire,0.7245,0.2458,0.2775,0.3671,2.4432
+Gradient boosting,0.7292,0.2449,0.2823,0.3734,2.4853

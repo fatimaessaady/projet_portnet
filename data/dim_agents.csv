@@ -1,0 +1,28 @@
+id_agent,nom_agent,bureau
+1,Agent_TAN_1,Tanger Med
+2,Agent_TAN_2,Tanger Med
+3,Agent_TAN_3,Tanger Med
+4,Agent_TAN_4,Tanger Med
+5,Agent_TAN_5,Tanger Med
+6,Agent_CAS_1,Casablanca
+7,Agent_CAS_2,Casablanca
+8,Agent_CAS_3,Casablanca
+9,Agent_CAS_4,Casablanca
+10,Agent_CAS_5,Casablanca
+11,Agent_AGA_1,Agadir
+12,Agent_AGA_2,Agadir
+13,Agent_AGA_3,Agadir
+14,Agent_NAD_1,Nador
+15,Agent_NAD_2,Nador
+16,Agent_DAK_1,Dakhla
+17,Agent_DAK_2,Dakhla
+18,Agent_MAR_1,Marrakech
+19,Agent_MAR_2,Marrakech
+20,Agent_MAR_3,Marrakech
+21,Agent_BER_1,Berrechid
+22,Agent_BER_2,Berrechid
+23,Agent_BER_3,Berrechid
+24,Agent_FKI_1,Fkih Ben Salah
+25,Agent_FKI_2,Fkih Ben Salah
+26,Agent_OUJ_1,Oujda
+27,Agent_OUJ_2,Oujda
